@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d1" for="node" attr.name="effective_date" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="D001">
+  <data key="d0">Document</data>
+  <data key="d1">2025-01-01 00:00:00</data>
+</node>
+<node id="Termination">
+  <data key="d0">Category</data>
+</node>
+<node id="D002">
+  <data key="d0">Document</data>
+  <data key="d1">2025-06-01 00:00:00</data>
+</node>
+<node id="D003">
+  <data key="d0">Document</data>
+  <data key="d1">2025-02-01 00:00:00</data>
+</node>
+<node id="Payment">
+  <data key="d0">Category</data>
+</node>
+<node id="D004">
+  <data key="d0">Document</data>
+  <data key="d1">2025-05-01 00:00:00</data>
+</node>
+<node id="D005">
+  <data key="d0">Document</data>
+  <data key="d1">2025-03-01 00:00:00</data>
+</node>
+<node id="Confidentiality">
+  <data key="d0">Category</data>
+</node>
+<node id="D006">
+  <data key="d0">Document</data>
+  <data key="d1">2025-04-01 00:00:00</data>
+</node>
+<node id="D007">
+  <data key="d0">Document</data>
+  <data key="d1">2025-01-01 00:00:00</data>
+</node>
+<node id="Expiry">
+  <data key="d0">Category</data>
+</node>
+<node id="D008">
+  <data key="d0">Document</data>
+  <data key="d1">2025-07-01 00:00:00</data>
+</node>
+<node id="D009">
+  <data key="d0">Document</data>
+  <data key="d1">2025-01-01 00:00:00</data>
+</node>
+<node id="Service Level">
+  <data key="d0">Category</data>
+</node>
+<node id="D010">
+  <data key="d0">Document</data>
+  <data key="d1">2025-08-01 00:00:00</data>
+</node>
+<edge source="D001" target="Termination">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D001" target="D002">
+  <data key="d2">chronologically_precedes</data>
+</edge>
+<edge source="D002" target="Termination">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D003" target="Payment">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D003" target="D004">
+  <data key="d2">chronologically_precedes</data>
+</edge>
+<edge source="D004" target="Payment">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D005" target="Confidentiality">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D005" target="D006">
+  <data key="d2">chronologically_precedes</data>
+</edge>
+<edge source="D006" target="Confidentiality">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D007" target="Expiry">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D007" target="D008">
+  <data key="d2">chronologically_precedes</data>
+</edge>
+<edge source="D008" target="Expiry">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D009" target="Service Level">
+  <data key="d2">belongs_to</data>
+</edge>
+<edge source="D009" target="D010">
+  <data key="d2">chronologically_precedes</data>
+</edge>
+<edge source="D010" target="Service Level">
+  <data key="d2">belongs_to</data>
+</edge>
+</graph></graphml>

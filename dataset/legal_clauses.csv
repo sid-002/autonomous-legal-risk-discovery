@@ -1,0 +1,11 @@
+document_id,clause_id,clause_text,category,effective_date
+D001,C001,The supplier must provide 60 days written notice before termination.,Termination,2025-01-01
+D002,C002,The supplier must provide 30 days written notice before termination.,Termination,2025-06-01
+D003,C003,Payment must be completed within 15 days of receiving the invoice.,Payment,2025-02-01
+D004,C004,The buyer must complete payment within 30 days of receiving the invoice.,Payment,2025-05-01
+D005,C005,Confidential information must not be disclosed to unauthorized parties.,Confidentiality,2025-03-01
+D006,C006,Employees must protect confidential business information.,Confidentiality,2025-04-01
+D007,C007,The agreement expires on 31 December 2027.,Expiry,2025-01-01
+D008,C008,The contract shall remain valid until 31 December 2028.,Expiry,2025-07-01
+D009,C009,The service provider must maintain system availability of 99 percent.,Service Level,2025-01-01
+D010,C010,The service provider must maintain system availability of 95 percent.,Service Level,2025-08-01
